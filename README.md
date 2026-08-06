@@ -24,6 +24,7 @@ Full-stack engineer at **Amoria Global Tech** in Kigali, Rwanda. I build **[Conn
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
@@ -32,8 +33,14 @@ Full-stack engineer at **Amoria Global Tech** in Kigali, Rwanda. I build **[Conn
 
 | Project | What it is |
 |---|---|
-| **[Connekyt](https://connekyt.com)** | Event-photography platform, from booking to delivery. Live in production. |
+| **[Connekyt](https://connekyt.com)** | Event-photography platform, from booking to delivery. Live in production. *TypeScript, Dart, Java.* |
+| **Scheduling platform** | Full product line at Amoria: Next.js web, Spring Boot backend, React Native mobile. In production. *TypeScript, Java.* |
+| **Kamero Research Base** | Research-management platform: student and supervisor dashboards, admin core, backend services. Contributor. *TypeScript, Go, PL/pgSQL.* |
+| **[Amoria Blog](https://github.com/CodeReveur/amoria_blog)** | Blog platform for Amoria's partners, contributors and team. *TypeScript.* |
+| **[global-map](https://github.com/Amoria-Global-Tech/global-map)** | Interactive map project at Amoria Global Tech. *CSS, JavaScript.* |
 | **[FindIt-Campus](https://github.com/jaxon456/FindIt-Campus)** | Android app for reporting and recovering lost items on campus. *Kotlin.* |
+
+…plus **15+ private product repositories** across the Amoria portfolio — TypeScript-first product builds in various stages from prototype to production.
 
 ## 🛠️ How I like to build
 
